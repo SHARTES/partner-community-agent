@@ -1,0 +1,43 @@
+name: Weekly draft
+
+on:
+  schedule:
+    - cron: "0 7 * * 5"   # every Friday 07:00 UTC (08:00 in Vienna in winter)
+  workflow_dispatch:       # lets you run it by hand from the Actions tab
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Generate weekly draft
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: python agent.py
+
+      - name: Save draft to the repo
+        run: |
+          git config user.name "content-agent"
+          git config user.email "content-agent@users.noreply.github.com"
+          git add output/
+          git commit -m "Weekly draft $(date +%Y-%m-%d)" || echo "No changes to commit"
+          git push
+
+      - name: Open a review issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          FILE=$(ls -t output/weekly_pack_*.md | head -1)
+          gh issue create --title "Review weekly draft: $(basename "$FILE" .md)" --body-file "$FILE"

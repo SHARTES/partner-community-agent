@@ -27,6 +27,12 @@ python agent.py --partner 0         # a specific partner
 
 The draft is saved to `output/weekly_pack_<next Monday>.md`.
 
+## Runs every Friday on its own
+
+A GitHub Actions workflow (`.github/workflows/weekly-draft.yml`) runs the agent every Friday morning in the cloud. It saves the new draft to `output/` and opens a GitHub issue with the draft, so the community manager gets a notification and reviews it there, using the checklist at the bottom. Posting to WhatsApp stays manual on purpose.
+
+To enable it, add your key as a repository secret named `OPENROUTER_API_KEY` (Settings → Secrets and variables → Actions). You can also start a run by hand from the Actions tab.
+
 ## Customise
 
 - `config.json`: community description, audience, RSS feeds, model names
