@@ -7,37 +7,37 @@
 *This week in AI, for our partners* 🗞️
 
 1. *ChatGPT will use one usage meter for Chat and Work*
-   Heavy users may hit limits sooner, so check how clients' teams use ChatGPT today and offer a custom assistant or API setup where limits would stop daily work.
+   Clients with heavy ChatGPT users may hit limits sooner, so you can offer to move their most repeated tasks into a dedicated assistant with its own usage budget.
    https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/
 
-2. *Amazon may let Meta's AI shopping agent buy on its site*
-   If AI agents start choosing products for shoppers, ecommerce clients will ask how their catalogs look to an agent, so you can offer product data cleanups and feed audits.
+2. *Amazon may let Meta's Muse AI agent shop on its marketplace*
+   Retail clients will start asking how AI shopping agents read their product data, so clean catalog feeds and structured product attributes become a project you can sell.
    https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions
 
-3. *Android's Gemini tool builds custom phone widgets from a plain description*
-   Client teams will get used to describing a small tool in plain words, so expect requests for live data views on mobile, which need clean and reliable data feeds behind them.
-   https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini
+3. *AI is putting pressure on US public records offices*
+   Public sector and legal clients may need a tool to sort, track and draft answers to records requests, which is a document pipeline plus assistant project you can scope.
+   https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/
 
 ## Tue 01 Dec · Question of the week
 
 *Question of the week* 💬
 
-What is the most useful small AI tool you built for a client in the last three months, and what task did it take off their team's plate? Reply with one example.
+What is the most repetitive task one of your clients still does by hand, and how would you automate it? Share one real example and reply here.
 
 ## Wed 02 Dec · Poll (create as a WhatsApp poll)
 
-*Quick poll* 📊 What do your clients ask for most right now?
+*Quick poll* 📊 What did clients ask you for most in the last month?
 
-- An internal AI assistant over company documents
-- An AI agent that handles a customer-facing task
-- Cleaner data pipelines before any AI work
-- Dashboards and reporting on existing data
+- A data pipeline or warehouse cleanup
+- An internal AI assistant for their team
+- A dashboard or reporting rebuild
+- An AI agent that automates a workflow
 
 ## Thu 03 Dec · Partner spotlight
 
 *Partner spotlight* 🤝
 
-This week we feature Example Partner Studio from Warsaw, Poland.
+Partner of the week: Example Partner Studio, Warsaw, Poland.
 They do product design and frontend development for B2B SaaS.
 Best fit: SaaS companies that need a data-heavy dashboard redesigned.
 They are looking for a data engineering partner for analytics projects. Message them on their WhatsApp in the community.
@@ -46,9 +46,9 @@ They are looking for a data engineering partner for analytics projects. Message 
 
 *Friday insight* 💡
 
-If a client runs a team assistant on a ChatGPT plan, ask them for one month of real usage before the next planning call. With a single usage meter coming, heavy users may reach limits sooner than expected. Knowing who the heavy users are tells you whether a custom assistant or an API setup would be cheaper and steadier for that team.
+Ask each client which three tasks their heaviest ChatGPT users run most often. Look for the ones that follow a fixed pattern, like summarizing calls or drafting from a template. Those are the easiest to turn into a small dedicated assistant. It gives the client a clear scope and gives you a quick first project.
 
-👉 Next members-only session: how to scope a first analytics project with a data engineering partner, and what the client should have ready. Reply "in" to get the invitation.
+👉 Next members-only session: how to scope a first AI assistant project for a client in two weeks. Reply "in" to get the invitation.
 
 ---
 ## Review checklist
