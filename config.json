@@ -1,0 +1,15 @@
+{
+  "community_description": "A WhatsApp community for the business partners of a Ukrainian data and AI services company (data engineering, data science, AI agents and assistants, web development).",
+  "audience": "Founders, sales leads and delivery leads at agencies, consultancies and tech companies that partner with us, refer clients and run joint projects.",
+  "feeds": [
+    "https://techcrunch.com/category/artificial-intelligence/feed/",
+    "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+    "https://venturebeat.com/category/ai/feed/",
+    "https://www.technologyreview.com/topic/artificial-intelligence/feed"
+  ],
+  "days": 7,
+  "items_per_feed": 8,
+  "openrouter_model": "anthropic/claude-sonnet-5.5",
+  "anthropic_model": "claude-sonnet-5",
+  "openai_model": "gpt-4o-mini"
+}

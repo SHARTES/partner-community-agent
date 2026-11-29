@@ -1,0 +1,18 @@
+[
+  {
+    "name": "Example Partner Studio",
+    "location": "Warsaw, Poland",
+    "what_they_do": "Product design and frontend development for B2B SaaS",
+    "best_fit_for": "SaaS companies that need a data-heavy dashboard redesigned",
+    "looking_for": "A data engineering partner for analytics projects",
+    "contact": "their WhatsApp in the community"
+  },
+  {
+    "name": "Example Growth Consultancy",
+    "location": "Berlin, Germany",
+    "what_they_do": "Go-to-market and CRM automation for mid-size companies",
+    "best_fit_for": "Teams moving from spreadsheets to a real CRM",
+    "looking_for": "AI agent and automation expertise for client projects",
+    "contact": "reply in the community"
+  }
+]
